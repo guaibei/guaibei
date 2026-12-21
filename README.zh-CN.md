@@ -28,7 +28,7 @@
 
 #### 精选项目 · 产品与全栈
 
-- **[飞碳 FitLite 轮组防伪系统](https://github.com/guaibei/fitlite-system-overview)** `商业项目 · 待上线`  
+- **[睿族品牌 · 飞碳 FitLite 轮组防伪系统](https://github.com/guaibei/fitlite-system-overview)** `商业项目 · 待上线`  
   “一轮一码”三端系统 — 主导小程序风格与启动动效、Windows 热敏打标端及 `Node.js / MySQL` 后端迁移。
 
 - **[天坛医院肿瘤课题组生物样本库](https://github.com/guaibei/biobank-system-overview)** `独立全栈 · 测试环境 MVP`  
