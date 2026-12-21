@@ -28,7 +28,7 @@ Working on **Edge AI**, **AI for EDA**, **IC Design**, and **Full-Stack Tooling*
 
 #### Selected Work · Product & Full-Stack
 
-- **[睿族品牌 · FitLite Wheelset Platform](https://github.com/guaibei/fitlite-system-overview)** `Commercial · pre-release`  
+- **[Startup Wheelset Brand · FitLite](https://github.com/guaibei/fitlite-system-overview)** `Commercial · launching soon`  
   Three-tier unit-level authenticity system — led mini-program visual direction & launch splash, Windows TSPL print app, and `Node.js / MySQL` backend.
 
 - **[Oncology Research Biobank](https://github.com/guaibei/biobank-system-overview)** `Tiantan Hospital group · MVP`  
