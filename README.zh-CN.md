@@ -6,7 +6,6 @@
 <samp>
   <a href="README.md">English</a> ·
   <a href="mailto:2601210535@pku.edu.cn">email</a> ·
-  <a href="https://github.com/guaibei/buxian-ai-overview/blob/main/docs/LLM_Agent_for_Analog_IC_Survey_2026.pdf">综述论文</a> ·
   <a href="https://github.com/guaibei/cmos-58ghz-pa-thesis/blob/main/docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf">本科毕设</a>
 </samp>
 
@@ -36,7 +35,6 @@
 
 #### 公开论文
 
-- **[大模型模拟 IC 设计综述（19 页）](https://github.com/guaibei/buxian-ai-overview/blob/main/docs/LLM_Agent_for_Analog_IC_Survey_2026.pdf)** — 梳理 15 篇代表论文与 `Virtuoso-Bridge` 工程经验。
 - **[5.8 GHz 宽带 PA 本科毕设（70 页）](https://github.com/guaibei/cmos-58ghz-pa-thesis/blob/main/docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf)** — 宽带匹配消融实验与理想无源/版图差异反思。
 
 ---

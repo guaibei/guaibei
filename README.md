@@ -6,7 +6,6 @@ Working on **Edge AI**, **AI for EDA**, **IC Design**, and **Full-Stack Tooling*
 <samp>
   <a href="README.zh-CN.md">中文</a> ·
   <a href="mailto:2601210535@pku.edu.cn">email</a> ·
-  <a href="https://github.com/guaibei/buxian-ai-overview/blob/main/docs/LLM_Agent_for_Analog_IC_Survey_2026.pdf">survey-pdf</a> ·
   <a href="https://github.com/guaibei/cmos-58ghz-pa-thesis/blob/main/docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf">thesis-pdf</a>
 </samp>
 
@@ -36,7 +35,6 @@ Working on **Edge AI**, **AI for EDA**, **IC Design**, and **Full-Stack Tooling*
 
 #### Writing
 
-- **[LLM Agents for Analog IC Design (19 pp.)](https://github.com/guaibei/buxian-ai-overview/blob/main/docs/LLM_Agent_for_Analog_IC_Survey_2026.pdf)** — Survey of 15 papers and practical `Virtuoso-Bridge` workflow lessons.
 - **[5.8 GHz Wideband CMOS PA Thesis (70 pp.)](https://github.com/guaibei/cmos-58ghz-pa-thesis/blob/main/docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf)** — Matching ablation study and schematic-to-layout gap reflection.
 
 ---
