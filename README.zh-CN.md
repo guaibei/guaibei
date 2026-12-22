@@ -5,7 +5,7 @@
 
 <samp>
   <a href="README.md">English</a> ·
-  <a href="mailto:2601210535@pku.edu.cn">email</a> ·
+  <a href="mailto:2601210535@stu.pku.edu.cn">email</a> ·
   <a href="https://github.com/guaibei/cmos-58ghz-pa-thesis/blob/main/docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf">本科毕设</a>
 </samp>
 
@@ -16,7 +16,7 @@
 - **[K1-Qwen3.5 端侧推理优化](https://github.com/guaibei/k1-qwen35-overview)** `国赛决赛 · 仅展示指标`  
   SpacemiT K1-X RISC-V（8 GB、无 Swap）对比官方基线 — 4B 预填充 **+489%**、生成 **+710%**、峰值内存 **−18%**。
 
-- **[buxian-ai 模拟版图修复](https://github.com/guaibei/buxian-ai-overview)** `AI4EDA · Zero-NDA`  
+- **[buxian-ai 模拟版图修复](https://github.com/guaibei/buxian-ai-overview)** `AI4EDA · 脱敏展示`  
   单卡 Qwen3.5-9B 模拟版图修复实验 — 冻结比较器开发集 **0/4 → 4/4**（零新增 DRC），8K×4 生成提速 **+139%**。
 
 - **[5.8 GHz 宽带 CMOS 功放](https://github.com/guaibei/cmos-58ghz-pa-thesis)** `中大校级优秀毕设`  
@@ -30,7 +30,7 @@
 - **[初创轮组品牌 · 飞碳 FitLite 防伪系统](https://github.com/guaibei/fitlite-system-overview)** `商业项目 · 即将上线`  
   “一轮一码”三端系统 — 主导小程序风格与启动动效、Windows 热敏打标端及 `Node.js / MySQL` 后端迁移。
 
-- **[天坛医院肿瘤课题组生物样本库](https://github.com/guaibei/biobank-system-overview)** `独立全栈 · 测试环境 MVP`  
+- **[天坛医院肿瘤课题组生物样本库](https://github.com/guaibei/biobank-system-overview)** `独立全栈 · 已部署测试环境`  
   独立完成产品设计与全栈开发 — 微信云托管日常 **¥3–5/月**，AES-256-GCM 密文与盲索引防重。
 
 #### 公开论文
