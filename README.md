@@ -5,7 +5,7 @@ Working on **Edge AI**, **AI for EDA**, **IC Design**, and **Full-Stack Tooling*
 
 <samp>
   <a href="README.zh-CN.md">中文</a> ·
-  <a href="mailto:2601210535@pku.edu.cn">email</a> ·
+  <a href="mailto:2601210535@stu.pku.edu.cn">email</a> ·
   <a href="https://github.com/guaibei/cmos-58ghz-pa-thesis/blob/main/docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf">thesis-pdf</a>
 </samp>
 
@@ -16,7 +16,7 @@ Working on **Edge AI**, **AI for EDA**, **IC Design**, and **Full-Stack Tooling*
 - **[K1-Qwen3.5 Edge Inference](https://github.com/guaibei/k1-qwen35-overview)** `Finalist · metrics only`  
   Qwen3.5-2B/4B on SpacemiT K1-X RISC-V (8 GB, no swap) — 4B prefill **+489%**, decode **+710%**, peak RAM **−18%** vs. official baseline.
 
-- **[buxian-ai](https://github.com/guaibei/buxian-ai-overview)** `AI4EDA · Zero-NDA`  
+- **[buxian-ai](https://github.com/guaibei/buxian-ai-overview)** `AI4EDA · De-identified`  
   Single-GPU Qwen3.5-9B workflow for analog layout repair — frozen comparator dev set **0/4 → 4/4** (0 new DRC), 8K×4 generation **+139%**.
 
 - **[5.8 GHz Wideband CMOS PA](https://github.com/guaibei/cmos-58ghz-pa-thesis)** `SYSU Outstanding Thesis`  
@@ -30,7 +30,7 @@ Working on **Edge AI**, **AI for EDA**, **IC Design**, and **Full-Stack Tooling*
 - **[Startup Wheelset Brand · FitLite](https://github.com/guaibei/fitlite-system-overview)** `Commercial · launching soon`  
   Three-tier unit-level authenticity system — led mini-program visual direction & launch splash, Windows TSPL print app, and `Node.js / MySQL` backend.
 
-- **[Oncology Research Biobank](https://github.com/guaibei/biobank-system-overview)** `Tiantan Hospital group · MVP`  
+- **[Oncology Research Biobank](https://github.com/guaibei/biobank-system-overview)** `Tiantan Hospital group · Test Env`  
   Independently designed and built full-stack sample tracking — CloudRun serverless (**¥3–5/mo** hosting), AES-256-GCM + blind-index deduplication.
 
 #### Writing
